@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280" role="img" aria-label="Ilustrasi Minuman Segar">
+  <rect width="400" height="280" fill="#FFD750"/>
+  <polygon points="145,65 255,65 240,225 160,225" fill="#F5E3CD" stroke="#1B1B1B" stroke-width="5"/>
+  <polygon points="154,115 246,115 236,217 164,217" fill="#F4A804"/>
+  <line x1="205" y1="35" x2="195" y2="165" stroke="#F91814" stroke-width="8" stroke-linecap="round"/>
+</svg>

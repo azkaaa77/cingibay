@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280" role="img" aria-label="Ilustrasi Topping Seblak">
+  <rect width="400" height="280" fill="#F5E3CD"/>
+  <rect x="65" y="55" width="270" height="170" fill="#F4A804" stroke="#1B1B1B" stroke-width="5"/>
+  <circle cx="145" cy="140" r="34" fill="#F91814" stroke="#1B1B1B" stroke-width="4"/>
+  <circle cx="210" cy="140" r="34" fill="#FFD750" stroke="#1B1B1B" stroke-width="4"/>
+  <circle cx="265" cy="140" r="28" fill="#FFFFFF" stroke="#1B1B1B" stroke-width="4"/>
+</svg>
